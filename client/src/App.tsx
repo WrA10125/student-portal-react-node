@@ -18,6 +18,7 @@ export default function App() {
     localStorage.setItem('user', JSON.stringify(studentData));
     setToken(userToken);
     setLoggedInUser(studentData);
+    console.log("Student data",studentData);
     toast.success('Signed in successfully');
   };
 
@@ -41,7 +42,7 @@ export default function App() {
       <div className="app-container">
         <Toaster position="top-right" toastOptions={{ className: 'app-toast' }} />
         <header className="navbar">
-          <h1 className="brand">🛡️ SecurePortal</h1>
+          <h1 className="brand">🛡️Student Portal</h1>
           <span className="user-badge">Student Management</span>
         </header>
         <div className="auth-wrapper">
